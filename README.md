@@ -1,7 +1,7 @@
 # Basic Network Sniffer - CodeAlpha Internship Task 1
 
 ## Overview
-This repository contains a Python-based **Basic Network Sniffer** developed as part of the CodeAlpha Cybersecurity Internship**. The project demonstrates packet capturing, analyzing packet headers, identifying protocols, and inspecting raw payloads to understand network data flow.
+This repository contains a Python-based **Basic Network Sniffer** developed as part of the CodeAlpha Cybersecurity Internship. The project demonstrates packet capturing, analyzing packet headers, identifying protocols, and inspecting raw payloads to understand network data flow.
 
 ---
 
@@ -28,8 +28,8 @@ This repository contains a Python-based **Basic Network Sniffer** developed as p
 
 1. **Clone the repository:**
    ```bash
-  git clone [link removed]
-  cd CodeAlpha_BasicNetworkSniffer
+   git clone https://github.com/Akash-347/CodeAlpha_BasicNetworkSniffer.git
+   cd CodeAlpha_BasicNetworkSniffer
 
 Install required dependencies:
 pip install scapy
